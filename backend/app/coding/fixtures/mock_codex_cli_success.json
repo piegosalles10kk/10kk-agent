@@ -1,0 +1,10 @@
+{
+  "provider": "codex_cli",
+  "status": "success",
+  "exit_code": 0,
+  "stdout": "Patch applied successfully.",
+  "stderr": "",
+  "summary": "Feature implemented in 2 files.",
+  "actual_tokens": 8000,
+  "files_changed": ["src/feature/handler.py", "tests/test_feature.py"]
+}

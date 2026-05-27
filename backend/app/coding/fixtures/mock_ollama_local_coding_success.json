@@ -1,0 +1,10 @@
+{
+  "provider": "ollama_local_coding",
+  "status": "success",
+  "exit_code": 0,
+  "stdout": "Typo fixed and test updated.",
+  "stderr": "",
+  "summary": "Simple typo fix in documentation.",
+  "actual_tokens": 2000,
+  "confidence": 0.92
+}

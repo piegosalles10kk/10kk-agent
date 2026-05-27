@@ -1,0 +1,11 @@
+{
+  "provider": "ollama_local_coding",
+  "status": "low_confidence",
+  "exit_code": 0,
+  "stdout": "Proposed patch but not confident.",
+  "stderr": "",
+  "summary": "Task may be too complex for local model.",
+  "actual_tokens": 3000,
+  "confidence": 0.45,
+  "should_escalate": true
+}

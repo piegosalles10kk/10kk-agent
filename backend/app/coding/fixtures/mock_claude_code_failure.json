@@ -1,0 +1,9 @@
+{
+  "provider": "claude_code",
+  "status": "failure",
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "Error: Could not parse the file structure.",
+  "summary": "Task failed due to parsing error.",
+  "actual_tokens": 5000
+}

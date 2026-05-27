@@ -1,0 +1,7 @@
+--- a/src/auth/login.py
++++ b/src/auth/login.py
+@@ -10,7 +10,7 @@ def login(username, password):
+-    if usrname == username:
++    if user.name == username:
+         return True
+     return False

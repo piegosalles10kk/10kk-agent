@@ -1,0 +1,10 @@
+{
+  "provider": "claude_code",
+  "status": "success",
+  "exit_code": 0,
+  "stdout": "Task completed successfully. Modified 3 files.",
+  "stderr": "",
+  "summary": "Fixed the bug in authentication module.",
+  "actual_tokens": 15000,
+  "files_changed": ["src/auth/login.py", "tests/test_auth.py", "src/auth/utils.py"]
+}

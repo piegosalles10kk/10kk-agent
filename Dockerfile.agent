@@ -1,0 +1,11 @@
+FROM golang:1.23-alpine AS builder
+WORKDIR /build
+COPY agent/go.mod agent/go.sum ./
+RUN go mod download
+COPY agent/ ./
+RUN CGO_ENABLED=0 go build -o nexus-agent ./cmd/agent/
+RUN cp nexus-agent nexus-agent-linux-amd64
+
+FROM alpine:3.20
+COPY --from=builder /build/nexus-agent-linux-amd64 /nexus-agent
+ENTRYPOINT ["/nexus-agent"]
